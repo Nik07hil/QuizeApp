@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Application MVP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- 1. Start Screen -->
+        <div id="start-screen" class="screen">
+            <h1>Welcome to the Quiz! 🧠</h1>
+            <p>Test your knowledge with these questions.</p>
+            <button id="start-btn" class="btn primary">Start Quiz</button>
+        </div>
+
+        <!-- 2. Quiz Screen (Initially Hidden) -->
+        <div id="quiz-screen" class="screen hide">
+            <div class="header">
+                <span id="question-number">Question 1/5</span>
+                <span id="timer-display">Time: 30s</span>
+                <span id="score-display">Score: 0</span>
+            </div>
+            
+            <h2 id="question-text">Question goes here?</h2>
+            
+            <div id="options-container" class="options-list">
+                <!-- Options will be injected here via JS -->
+            </div>
+
+            <button id="next-btn" class="btn primary hide">Next Question</button>
+        </div>
+
+        <!-- 3. Result Screen (Initially Hidden) -->
+        <div id="result-screen" class="screen hide">
+            <h2>Quiz Completed! 🏁</h2>
+            <div class="result-card">
+                <p>Your Score: <span id="final-score">0</span></p>
+                <p>Percentage: <span id="percentage">0%</span></p>
+                <h3 id="result-message">Message</h3>
+            </div>
+            <button id="restart-btn" class="btn primary">Restart Quiz</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
